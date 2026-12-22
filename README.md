@@ -18,7 +18,6 @@ Sou especialista em engenharia de dados focado em construir pipelines de dados r
 
 Meu ecossistema de desenvolvimento é dividido em pilares estratégicos:
 
-### 🚀 [data-platform](https://github.com/HoracioBiancardi/data-platform)
 *Repositório central de infraestrutura e engenharia de dados.*
 * **Do que se trata:** Pipelines de ingestão, transformação e qualidade de dados.
 * **Stack:** dbt, Apache Airflow, Python.
